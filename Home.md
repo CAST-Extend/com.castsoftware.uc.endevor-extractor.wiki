@@ -1,5 +1,7 @@
 # Endevor Extractor, v1.1.0
 
+The extension is delivered as-is and The extension is published under GNU LGPL v3 open source license.
+
 ## What this extension contains?
 A jar file allowing to extract source code from Endevor in CLI and with a user interface.
 
