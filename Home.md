@@ -48,6 +48,9 @@ Any version of CAST
 ### Supported DBMS servers
 Any DB 
 
+### Endevor compatibility
+Endevor 18 or higher
+
 ## Bug Fix List
 * None so far
 
